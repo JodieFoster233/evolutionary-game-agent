@@ -1,6 +1,6 @@
 """
 Network Evolutionary Game - Minimal Demo
-基于 Q-learning 与费米规则的网络合作演化
+独立演示版：基于 Q-learning 的网络合作演化仿真
 """
 
 import networkx as nx
