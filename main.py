@@ -13,7 +13,7 @@ R = 1.0
 T = 1.5
 P = 0.0
 S = 0.0
-K_FERMI = 0.1
+
 NUM_C = 5
 NUM_A = 5
 STATE_SIZE = NUM_C * NUM_A
